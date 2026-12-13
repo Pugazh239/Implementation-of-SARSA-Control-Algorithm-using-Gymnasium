@@ -227,6 +227,15 @@ env.close()
 
 ## Output
 
+<img width="1082" height="632" alt="Screenshot 2026-12-13 160653" src="https://github.com/user-attachments/assets/3d68ba22-d1ef-4039-aa34-03561319d0f6" />
+
+
+<img width="595" height="705" alt="Screenshot 2026-12-13 160705" src="https://github.com/user-attachments/assets/ffeae40a-a6ad-43d1-b7df-6f19790e8ee9" />
+
+
+
+
+
 
 
 
@@ -235,19 +244,16 @@ env.close()
 ---
 
 ## Result
-```text
+
+The SARSA control algorithm was successfully implemented using the Gymnasium FrozenLake-v1 environment.The agent learned an action-value function using the SARSA update rule and an epsilon-greedy policy. The learned Q-table was used to obtain the state-value function and the best action for each state. The training results demonstrate that the agent can learn a policy for navigating the FrozenLake environment and reaching the goal while avoiding undesirable states.
 
 
 
-```
+
 
 ---
 
 ## Inference
-```text
-
-
-
-```
+From this experiment, it can be inferred that SARSA is an on-policy reinforcement learning algorithm that learns from the actions actually selected by the agent.Initially, the Q-table contains zero values because the agent has no prior knowledge of the environment. During training, the Q-values are gradually updated based on the rewards received from the environment.The epsilon-greedy strategy helps the agent balance exploration and exploitation. At the beginning of training, a high epsilon value encourages exploration of different actions. As epsilon decreases, the agent increasingly selects actions with higher Q-values.The final Q-table represents the learned action values, while the state-value function represents the estimated value of each state. The learned policy selects the action with the highest Q-value for each state.Therefore, the experiment demonstrates that SARSA can learn an effective control policy through repeated interaction with an environment without being explicitly given the correct path to the goal.
 ---
 
